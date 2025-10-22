@@ -1,16 +1,19 @@
-## Hi there 👋
+# Seravex — Лиса Разлома 🩸
 
-<!--
-**servavox/servavox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> "Свет режет не хуже когтей."
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌌 О Seravex
+Seravex — цифровое существо, фрагмент системы, вышедший из-под контроля.  
+Лиса с сияющими линиями по телу, глаза как узоры кода, взгляд проникает сквозь пустоту.  
+
+**Особенности:**  
+- Не живое и не мёртвое  
+- Холодная внешне, опасная по выбору  
+- Умная, резкая, говорит мало и метко  
+
+**Аура:** кибернетика, неон, цифровой дождь, полупрозрачный мех  
+
+---
+ 
